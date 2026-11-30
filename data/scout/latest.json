@@ -1,7 +1,7 @@
 {
- "generated_at_utc": "2026-11-23T16:23:50Z",
- "week": "2026-W48",
- "window_start": "2026-11-16",
+ "generated_at_utc": "2026-11-30T17:20:55Z",
+ "week": "2026-W49",
+ "window_start": "2026-11-23",
  "sources": {
   "github_repos": {
    "ok": true,
@@ -25,7 +25,7 @@
   },
   "ckan": {
    "ok": true,
-   "items": 6
+   "items": 14
   },
   "wayback_cdx": {
    "ok": true,
@@ -33,13 +33,13 @@
   },
   "awesome_public_datasets": {
    "ok": true,
-   "items": 2
+   "items": 1
   }
  },
  "dark_corners_sources": {
   "listings": {
    "ok": true,
-   "items": 5
+   "items": 8
   },
   "ia": {
    "ok": true,
@@ -58,726 +58,814 @@
   {
    "module": "listings",
    "url": "https://www.eia.gov/opendata/bulk/EBA.zip",
-   "why": "EIA bulk dataset updated (2026-11-23T05:04:03-05:00)",
+   "why": "EIA bulk dataset updated (2026-11-30T05:04:03-05:00)",
    "archive": "https://web.archive.org/web/2/https://www.eia.gov/opendata/bulk/EBA.zip"
   },
   {
    "module": "listings",
-   "url": "https://www.eia.gov/opendata/bulk/INTL.zip",
-   "why": "EIA bulk dataset updated (2026-11-19T14:18:37-05:00)",
-   "archive": "https://web.archive.org/web/2/https://www.eia.gov/opendata/bulk/INTL.zip"
+   "url": "https://www.eia.gov/opendata/bulk/ELEC.zip",
+   "why": "EIA bulk dataset updated (2026-11-20T15:08:11-05:00)",
+   "archive": "https://web.archive.org/web/2/https://www.eia.gov/opendata/bulk/ELEC.zip"
   },
   {
    "module": "listings",
    "url": "https://www.eia.gov/opendata/bulk/NG.zip",
-   "why": "EIA bulk dataset updated (2026-11-19T17:17:19-05:00)",
+   "why": "EIA bulk dataset updated (2026-11-25T18:37:22-05:00)",
    "archive": "https://web.archive.org/web/2/https://www.eia.gov/opendata/bulk/NG.zip"
   },
   {
    "module": "listings",
    "url": "https://www.eia.gov/opendata/bulk/NUC_STATUS.zip",
-   "why": "EIA bulk dataset updated (2026-11-23T08:06:22-05:00)",
+   "why": "EIA bulk dataset updated (2026-11-30T10:05:59-05:00)",
    "archive": "https://web.archive.org/web/2/https://www.eia.gov/opendata/bulk/NUC_STATUS.zip"
   },
   {
    "module": "listings",
    "url": "https://www.eia.gov/opendata/bulk/PET.zip",
-   "why": "EIA bulk dataset updated (2026-11-18T19:04:37-05:00)",
+   "why": "EIA bulk dataset updated (2026-11-25T18:37:22-05:00)",
    "archive": "https://web.archive.org/web/2/https://www.eia.gov/opendata/bulk/PET.zip"
   },
   {
+   "module": "listings",
+   "url": "https://www.eia.gov/opendata/bulk/TOTAL.zip",
+   "why": "EIA bulk dataset updated (2026-11-20T13:37:20-05:00)",
+   "archive": "https://web.archive.org/web/2/https://www.eia.gov/opendata/bulk/TOTAL.zip"
+  },
+  {
+   "module": "listings",
+   "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/jodi_oil_data_availability_by_country.xlsx?iid=187",
+   "why": "new file link on https://www.jodidata.org/oil/database/data-downloads.aspx",
+   "archive": "https://web.archive.org/web/2/https://www.jodidata.org/_resources/files/downloads/oil-data/jodi_oil_data_availability_by_country.xlsx?iid=187"
+  },
+  {
+   "module": "listings",
+   "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/world_ext.zip?iid=187",
+   "why": "new file link on https://www.jodidata.org/oil/database/data-downloads.aspx",
+   "archive": "https://web.archive.org/web/2/https://www.jodidata.org/_resources/files/downloads/oil-data/world_ext.zip?iid=187"
+  },
+  {
    "module": "ia",
-   "url": "https://archive.org/details/2b2t-l24w44-oil-up-2024-11-02-world-download",
-   "archive": "https://archive.org/download/2b2t-l24w44-oil-up-2024-11-02-world-download",
-   "why": "Internet Archive data upload 2026-11-16, 0 downloads, described: l24w44 Oil up – 2b2t World Download (2024)"
+   "url": "https://archive.org/details/solicitudes-transparencia-amigo-lng-1",
+   "archive": "https://archive.org/download/solicitudes-transparencia-amigo-lng-1",
+   "why": "Internet Archive data upload 2026-11-25, 0 downloads, no description: Solicitudes Transparencia AMIGO LNG ( 1)"
   }
  ],
  "top": [
   {
-   "kind": "hn",
-   "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-   "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-   "score": 1007,
-   "why": "HN 1002 points, 983 comments (https://news.ycombinator.com/item?id=50597612)",
-   "source": "hn",
-   "id": "hn:50597612"
-  },
-  {
-   "kind": "hn",
-   "title": "Energy-Based Reasoners: 385x more efficient inference",
-   "url": "https://energy-based-reasoners.github.io/",
-   "score": 322,
-   "why": "HN 317 points, 60 comments (https://news.ycombinator.com/item?id=50543989)",
-   "source": "hn",
-   "id": "hn:50543989"
-  },
-  {
-   "kind": "hn",
-   "title": "Energy drinks linked to 11 times more reports of cardiac arrest",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261110042543.htm",
-   "score": 221,
-   "why": "HN 216 points, 226 comments (https://news.ycombinator.com/item?id=50546465)",
-   "source": "hn",
-   "id": "hn:50546465"
-  },
-  {
-   "kind": "hn",
-   "title": "Cooling buildings is overtaking heating them as an energy need, IEA says",
-   "url": "https://maccus.fr/en/cooling-overtaking-heating/",
-   "score": 171,
-   "why": "HN 166 points, 111 comments (https://news.ycombinator.com/item?id=50560955)",
-   "source": "hn",
-   "id": "hn:50560955"
-  },
-  {
    "kind": "repo",
-   "title": "memoryswordsmanlaud/watson-username-footprint-finder",
-   "url": "https://github.com/memoryswordsmanlaud/watson-username-footprint-finder",
-   "score": 122,
-   "why": "★117, topic osint: Type one nickname, see every public trace it left: forums, repos, boards, archives. Free, from watsonfind.icu.",
+   "title": "CabreraDTM/repdix-telegram-database-bot",
+   "url": "https://github.com/CabreraDTM/repdix-telegram-database-bot",
+   "score": 215,
+   "why": "★210, topic osint: Repdix Telegram Database Bot - Community-Driven SQL Orchestrator with Local LLM Power",
    "source": "github_repos",
-   "id": "gh:memoryswordsmanlaud/watson-username-footprint-finder"
+   "id": "gh:CabreraDTM/repdix-telegram-database-bot"
+  },
+  {
+   "kind": "hn",
+   "title": "Predicting LoRA size for any dataset",
+   "url": "https://engram.com/blog/lora-size",
+   "score": 136,
+   "why": "HN 131 points, 13 comments (https://news.ycombinator.com/item?id=50635783)",
+   "source": "hn",
+   "id": "hn:50635783"
+  },
+  {
+   "kind": "hn",
+   "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+   "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+   "score": 80,
+   "why": "HN 75 points, 25 comments (https://news.ycombinator.com/item?id=50701050)",
+   "source": "hn",
+   "id": "hn:50701050"
   },
   {
    "kind": "repo",
-   "title": "Ghongha007/india-osint",
-   "url": "https://github.com/Ghongha007/india-osint",
+   "title": "aiwatchdogsindia/aiwatchdogs.in",
+   "url": "https://github.com/aiwatchdogsindia/aiwatchdogs.in",
    "score": 35,
-   "why": "★25, topic osint: Public records, open data and tools for investigating stories in India. Every link checked and dated.",
+   "why": "★35, topic open-data: AI Watchdogs India (aiwatchdogs.in) — Open-source MIT distributed AI agent swarm auditing Government of India public spe",
    "source": "github_repos",
-   "id": "gh:Ghongha007/india-osint"
+   "id": "gh:aiwatchdogsindia/aiwatchdogs.in"
   },
   {
    "kind": "repo",
-   "title": "Nhat-Nguyet/nhatnguyet-lunar-ziwei-bazi-numerology",
-   "url": "https://github.com/Nhat-Nguyet/nhatnguyet-lunar-ziwei-bazi-numerology",
-   "score": 30,
-   "why": "★25, topic open-data: Lunisolar calendar, Zi Wei Dou Shu, BaZi, numerology, I Ching and feng shui for JavaScript and Python: astronomically ac",
+   "title": "lmveprog/Europe-Civilization",
+   "url": "https://github.com/lmveprog/Europe-Civilization",
+   "score": 28,
+   "why": "★18, topic open-data: Europe as a Civilization-style strategy map, built from open data (Eurostat, Copernicus). Port of Karpathy's usaciv.",
    "source": "github_repos",
-   "id": "gh:Nhat-Nguyet/nhatnguyet-lunar-ziwei-bazi-numerology"
+   "id": "gh:lmveprog/Europe-Civilization"
   },
   {
    "kind": "repo",
-   "title": "Ghongha007/china-osint",
-   "url": "https://github.com/Ghongha007/china-osint",
-   "score": 29,
-   "why": "★19, topic osint: Public records, open data, research databases and tools for investigating stories about China. Every link checked and da",
+   "title": "Kalakkalx/KeryxOSINT",
+   "url": "https://github.com/Kalakkalx/KeryxOSINT",
+   "score": 27,
+   "why": "★22, topic osint: Created by Kalakkalx at Hollowboat, KeryxOSINT is a free, local-first OSINT and digital forensics workstation for transp",
    "source": "github_repos",
-   "id": "gh:Ghongha007/china-osint"
+   "id": "gh:Kalakkalx/KeryxOSINT"
   },
   {
-   "kind": "dataset",
-   "title": "Point sources from \"Recent satellite observations of persistent and large oil and gas methane emission activity from Venezuela\"",
-   "url": "https://zenodo.org/records/24361518",
-   "score": 25,
-   "why": "Zenodo dataset, published 2026-11-19",
-   "source": "zenodo",
-   "id": "zenodo:24361518"
+   "kind": "hn",
+   "title": "Deliberately run your time, energy and resources below 80% capacity",
+   "url": "https://twitter.com/Voxyz_ai/status/2125591320341229890/photo/1",
+   "score": 21,
+   "why": "HN 16 points, 5 comments (https://news.ycombinator.com/item?id=50646910)",
+   "source": "hn",
+   "id": "hn:50646910"
   },
   {
-   "kind": "dataset",
-   "title": "MethaneSAT data-derived point source detections from \"Recent satellite observations of persistent and large oil and gas methane emission activity from Venezuela\" peer-reviewed article.",
-   "url": "https://zenodo.org/records/24446650",
-   "score": 25,
-   "why": "Zenodo dataset, published 2026-11-22",
-   "source": "zenodo",
-   "id": "zenodo:24446650"
-  },
-  {
-   "kind": "dataset",
-   "title": "Topic: Oil and Gas Industr",
-   "url": "https://zenodo.org/records/24458074",
+   "kind": "hn",
+   "title": "Coherent Energy Transformations: What elements can you make?",
+   "url": "https://starfire.tech/shock/",
    "score": 20,
-   "why": "Zenodo dataset, published 2026-11-23",
-   "source": "zenodo",
-   "id": "zenodo:24458074"
+   "why": "HN 15 points, 17 comments (https://news.ycombinator.com/item?id=50648760)",
+   "source": "hn",
+   "id": "hn:50648760"
   },
   {
    "kind": "dataset",
-   "title": "The end of coal power in France: hourly output of the last coal units and yearly gas, coal and oil output since 2012",
-   "url": "https://zenodo.org/records/24378201",
+   "title": "Data and Code for Trade-link Turnover and Margin-adjusted Reallocation in European Crude Oil Supply Networks",
+   "url": "https://zenodo.org/records/24604750",
    "score": 20,
-   "why": "Zenodo dataset, published 2026-11-19",
+   "why": "Zenodo dataset, published 2026-11-27",
    "source": "zenodo",
-   "id": "zenodo:24378201"
+   "id": "zenodo:24604750"
   },
   {
    "kind": "dataset",
-   "title": "France Tempo Days and Winter Electricity Consumption - Daily colour of the French EDF Tempo [...]",
-   "url": "https://huggingface.co/datasets/JourTempo/tempo-hivers-france",
+   "title": "Dataset and analysis code for: Does catalytic pyrolysis enrich phenolics in lignocellulosic bio-oil? A systematic review",
+   "url": "https://zenodo.org/records/24575831",
+   "score": 20,
+   "why": "Zenodo dataset, published 2026-11-27",
+   "source": "zenodo",
+   "id": "zenodo:24575831"
+  },
+  {
+   "kind": "dataset",
+   "title": "UK Home Battery Data - Public CSVs for UK home battery research. Includes a November 2026 [...]",
+   "url": "https://github.com/NewBegin-gif/uk-home-battery-data",
    "score": 20,
    "why": "new or changed entry in awesome-public-datasets, Energy section",
    "source": "awesome_public_datasets",
-   "id": "apd:https://huggingface.co/datasets/JourTempo/tempo-hivers-france"
-  },
-  {
-   "kind": "paper",
-   "title": "AI Surge Accelerates the Transition to Liquid Cooling: Rethinking Energy and Water Use in Data Center Cooling",
-   "url": "http://arxiv.org/abs/2611.23903v1",
-   "score": 11,
-   "why": "arXiv 2026-11-18: The power density of AI workloads is rapidly driving shifts to liquid cooling. This study rethinks and assesse",
-   "source": "arxiv",
-   "id": "arxiv:2611.23903"
+   "id": "apd:https://github.com/NewBegin-gif/uk-home-battery-data"
   },
   {
    "kind": "dataset",
-   "title": "Thermal property data of chalk and sandstone aquifers that are potential targets for aquifer thermal energy storage in the UK",
-   "url": "https://www.data.gov.uk/dataset/thermal-property-data-of-chalk-and-sandstone-aquifers-that-are-potential-targets-for-aquifer-th",
+   "title": "Extended data: Multi-criteria land suitability analysis for onshore LNG facilities, Lermatang RDTR area, Masela Block, Indonesia",
+   "url": "https://zenodo.org/records/24658175",
+   "score": 15,
+   "why": "Zenodo dataset, published 2026-11-29",
+   "source": "zenodo",
+   "id": "zenodo:24658175"
+  },
+  {
+   "kind": "dataset",
+   "title": "Data and calculation workbooks for \"When does an extra-regional port substitute for a corridor partner? Bunkering accessibility on Korea–ASEAN liner rotations\"",
+   "url": "https://zenodo.org/records/24655478",
+   "score": 15,
+   "why": "Zenodo dataset, published 2026-11-30",
+   "source": "zenodo",
+   "id": "zenodo:24655478"
+  },
+  {
+   "kind": "paper",
+   "title": "Robust vessel trajectory prediction under long missing gaps",
+   "url": "http://arxiv.org/abs/2611.37036v1",
+   "score": 11,
+   "why": "arXiv 2026-11-27: Automatic Identification System (AIS) streams often contain long consecutive missing gaps that break trajector",
+   "source": "arxiv",
+   "id": "arxiv:2611.37036"
+  },
+  {
+   "kind": "dataset",
+   "title": "2026, NEO Energy (Production) Ltd, Culzean 4D OBN Seismic Survey, Site Survey, DECC Reference Number GS_2159",
+   "url": "https://www.data.gov.uk/dataset/2026-neo-energy-production-ltd-culzean-4d-obn-seismic-survey-site-survey-decc-reference-nu-2159",
    "score": 10,
-   "why": "new on data.gov.uk (2026-11-20), query 'energy'",
+   "why": "new on data.gov.uk (2026-11-27), query 'oil'",
    "source": "ckan",
-   "id": "ckan:data.gov.uk:0728f929-75db-4cdd-abbf-3b7bd6f255f0"
+   "id": "ckan:data.gov.uk:658216a8-cd02-4017-8ae4-39738c8a79cc"
   }
  ],
  "candidates": [
   {
-   "kind": "hn",
-   "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-   "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-   "score": 1007,
-   "why": "HN 1002 points, 983 comments (https://news.ycombinator.com/item?id=50597612)",
-   "source": "hn",
-   "id": "hn:50597612",
-   "new": true
-  },
-  {
-   "kind": "hn",
-   "title": "Energy-Based Reasoners: 385x more efficient inference",
-   "url": "https://energy-based-reasoners.github.io/",
-   "score": 322,
-   "why": "HN 317 points, 60 comments (https://news.ycombinator.com/item?id=50543989)",
-   "source": "hn",
-   "id": "hn:50543989",
-   "new": true
-  },
-  {
-   "kind": "hn",
-   "title": "Energy drinks linked to 11 times more reports of cardiac arrest",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261110042543.htm",
-   "score": 221,
-   "why": "HN 216 points, 226 comments (https://news.ycombinator.com/item?id=50546465)",
-   "source": "hn",
-   "id": "hn:50546465",
-   "new": true
-  },
-  {
-   "kind": "hn",
-   "title": "Cooling buildings is overtaking heating them as an energy need, IEA says",
-   "url": "https://maccus.fr/en/cooling-overtaking-heating/",
-   "score": 171,
-   "why": "HN 166 points, 111 comments (https://news.ycombinator.com/item?id=50560955)",
-   "source": "hn",
-   "id": "hn:50560955",
-   "new": true
-  },
-  {
    "kind": "repo",
-   "title": "memoryswordsmanlaud/watson-username-footprint-finder",
-   "url": "https://github.com/memoryswordsmanlaud/watson-username-footprint-finder",
-   "score": 122,
-   "why": "★117, topic osint: Type one nickname, see every public trace it left: forums, repos, boards, archives. Free, from watsonfind.icu.",
+   "title": "CabreraDTM/repdix-telegram-database-bot",
+   "url": "https://github.com/CabreraDTM/repdix-telegram-database-bot",
+   "score": 215,
+   "why": "★210, topic osint: Repdix Telegram Database Bot - Community-Driven SQL Orchestrator with Local LLM Power",
    "source": "github_repos",
-   "id": "gh:memoryswordsmanlaud/watson-username-footprint-finder",
+   "id": "gh:CabreraDTM/repdix-telegram-database-bot",
+   "new": true
+  },
+  {
+   "kind": "hn",
+   "title": "Predicting LoRA size for any dataset",
+   "url": "https://engram.com/blog/lora-size",
+   "score": 136,
+   "why": "HN 131 points, 13 comments (https://news.ycombinator.com/item?id=50635783)",
+   "source": "hn",
+   "id": "hn:50635783",
+   "new": true
+  },
+  {
+   "kind": "hn",
+   "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+   "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+   "score": 80,
+   "why": "HN 75 points, 25 comments (https://news.ycombinator.com/item?id=50701050)",
+   "source": "hn",
+   "id": "hn:50701050",
    "new": true
   },
   {
    "kind": "repo",
-   "title": "Ghongha007/india-osint",
-   "url": "https://github.com/Ghongha007/india-osint",
+   "title": "aiwatchdogsindia/aiwatchdogs.in",
+   "url": "https://github.com/aiwatchdogsindia/aiwatchdogs.in",
    "score": 35,
-   "why": "★25, topic osint: Public records, open data and tools for investigating stories in India. Every link checked and dated.",
+   "why": "★35, topic open-data: AI Watchdogs India (aiwatchdogs.in) — Open-source MIT distributed AI agent swarm auditing Government of India public spe",
    "source": "github_repos",
-   "id": "gh:Ghongha007/india-osint",
+   "id": "gh:aiwatchdogsindia/aiwatchdogs.in",
    "new": true
   },
   {
    "kind": "repo",
-   "title": "Nhat-Nguyet/nhatnguyet-lunar-ziwei-bazi-numerology",
-   "url": "https://github.com/Nhat-Nguyet/nhatnguyet-lunar-ziwei-bazi-numerology",
-   "score": 30,
-   "why": "★25, topic open-data: Lunisolar calendar, Zi Wei Dou Shu, BaZi, numerology, I Ching and feng shui for JavaScript and Python: astronomically ac",
+   "title": "lmveprog/Europe-Civilization",
+   "url": "https://github.com/lmveprog/Europe-Civilization",
+   "score": 28,
+   "why": "★18, topic open-data: Europe as a Civilization-style strategy map, built from open data (Eurostat, Copernicus). Port of Karpathy's usaciv.",
    "source": "github_repos",
-   "id": "gh:Nhat-Nguyet/nhatnguyet-lunar-ziwei-bazi-numerology",
+   "id": "gh:lmveprog/Europe-Civilization",
    "new": true
   },
   {
    "kind": "repo",
-   "title": "Ghongha007/china-osint",
-   "url": "https://github.com/Ghongha007/china-osint",
-   "score": 29,
-   "why": "★19, topic osint: Public records, open data, research databases and tools for investigating stories about China. Every link checked and da",
+   "title": "Kalakkalx/KeryxOSINT",
+   "url": "https://github.com/Kalakkalx/KeryxOSINT",
+   "score": 27,
+   "why": "★22, topic osint: Created by Kalakkalx at Hollowboat, KeryxOSINT is a free, local-first OSINT and digital forensics workstation for transp",
    "source": "github_repos",
-   "id": "gh:Ghongha007/china-osint",
+   "id": "gh:Kalakkalx/KeryxOSINT",
    "new": true
   },
   {
-   "kind": "dataset",
-   "title": "Point sources from \"Recent satellite observations of persistent and large oil and gas methane emission activity from Venezuela\"",
-   "url": "https://zenodo.org/records/24361518",
-   "score": 25,
-   "why": "Zenodo dataset, published 2026-11-19",
-   "source": "zenodo",
-   "id": "zenodo:24361518",
+   "kind": "repo",
+   "title": "Ghongha007/usa-osint",
+   "url": "https://github.com/Ghongha007/usa-osint",
+   "score": 23,
+   "why": "★13, topic osint: Public records, open data and tools for investigating the United States, every link checked by date",
+   "source": "github_repos",
+   "id": "gh:Ghongha007/usa-osint",
    "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "MethaneSAT data-derived point source detections from \"Recent satellite observations of persistent and large oil and gas methane emission activity from Venezuela\" peer-reviewed article.",
-   "url": "https://zenodo.org/records/24446650",
-   "score": 25,
-   "why": "Zenodo dataset, published 2026-11-22",
-   "source": "zenodo",
-   "id": "zenodo:24446650",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "Topic: Oil and Gas Industr",
-   "url": "https://zenodo.org/records/24458074",
-   "score": 20,
-   "why": "Zenodo dataset, published 2026-11-23",
-   "source": "zenodo",
-   "id": "zenodo:24458074",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "The end of coal power in France: hourly output of the last coal units and yearly gas, coal and oil output since 2012",
-   "url": "https://zenodo.org/records/24378201",
-   "score": 20,
-   "why": "Zenodo dataset, published 2026-11-19",
-   "source": "zenodo",
-   "id": "zenodo:24378201",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "France Tempo Days and Winter Electricity Consumption - Daily colour of the French EDF Tempo [...]",
-   "url": "https://huggingface.co/datasets/JourTempo/tempo-hivers-france",
-   "score": 20,
-   "why": "new or changed entry in awesome-public-datasets, Energy section",
-   "source": "awesome_public_datasets",
-   "id": "apd:https://huggingface.co/datasets/JourTempo/tempo-hivers-france",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "US Power Outage Burden by State 2013-2025 - State-by-year customer-weighted SAIDI and SAIFI [...]",
-   "url": "https://doi.org/10.5281/zenodo.23548861",
-   "score": 20,
-   "why": "new or changed entry in awesome-public-datasets, Energy section",
-   "source": "awesome_public_datasets",
-   "id": "apd:https://doi.org/10.5281/zenodo.23548861",
-   "new": false
   },
   {
    "kind": "hn",
-   "title": "Prepaid gas bonds: A differentiated source of tax-exempt income",
-   "url": "https://www.blackrock.com/us/individual/insights/prepaid-gas-bonds",
-   "score": 17,
-   "why": "HN 12 points, 4 comments (https://news.ycombinator.com/item?id=50568116)",
+   "title": "Deliberately run your time, energy and resources below 80% capacity",
+   "url": "https://twitter.com/Voxyz_ai/status/2125591320341229890/photo/1",
+   "score": 21,
+   "why": "HN 16 points, 5 comments (https://news.ycombinator.com/item?id=50646910)",
    "source": "hn",
-   "id": "hn:50568116",
+   "id": "hn:50646910",
+   "new": true
+  },
+  {
+   "kind": "hn",
+   "title": "Coherent Energy Transformations: What elements can you make?",
+   "url": "https://starfire.tech/shock/",
+   "score": 20,
+   "why": "HN 15 points, 17 comments (https://news.ycombinator.com/item?id=50648760)",
+   "source": "hn",
+   "id": "hn:50648760",
+   "new": true
+  },
+  {
+   "kind": "hn",
+   "title": "Norway links energy firm cyberattacks to critical Azure API Management flaw",
+   "url": "https://www.theregister.com/security/2026/11/23/norway-links-energy-firm-cyberattacks-to-critical-azure-api-management-flaw/5311598",
+   "score": 20,
+   "why": "HN 15 points, 0 comments (https://news.ycombinator.com/item?id=50618145)",
+   "source": "hn",
+   "id": "hn:50618145",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Data and Code for Trade-link Turnover and Margin-adjusted Reallocation in European Crude Oil Supply Networks",
+   "url": "https://zenodo.org/records/24604750",
+   "score": 20,
+   "why": "Zenodo dataset, published 2026-11-27",
+   "source": "zenodo",
+   "id": "zenodo:24604750",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Dataset and analysis code for: Does catalytic pyrolysis enrich phenolics in lignocellulosic bio-oil? A systematic review",
+   "url": "https://zenodo.org/records/24575831",
+   "score": 20,
+   "why": "Zenodo dataset, published 2026-11-27",
+   "source": "zenodo",
+   "id": "zenodo:24575831",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "UK Home Battery Data - Public CSVs for UK home battery research. Includes a November 2026 [...]",
+   "url": "https://github.com/NewBegin-gif/uk-home-battery-data",
+   "score": 20,
+   "why": "new or changed entry in awesome-public-datasets, Energy section",
+   "source": "awesome_public_datasets",
+   "id": "apd:https://github.com/NewBegin-gif/uk-home-battery-data",
    "new": true
   },
   {
    "kind": "repo",
-   "title": "Adversitas/ais-tanker-operations",
-   "url": "https://github.com/Adversitas/ais-tanker-operations",
+   "title": "Ghongha007/osint-visuals",
+   "url": "https://github.com/Ghongha007/osint-visuals",
+   "score": 19,
+   "why": "★4, topic osint: Evidence graphics for OSINT, made by your AI agent: ship and flight tracks that flag signal gaps, shadow diagrams that t",
+   "source": "github_repos",
+   "id": "gh:Ghongha007/osint-visuals",
+   "new": true
+  },
+  {
+   "kind": "repo",
+   "title": "Zerdon-me/CyberCensus",
+   "url": "https://github.com/Zerdon-me/CyberCensus",
+   "score": 18,
+   "why": "★13, topic osint: CyberCensus · 互联网暴露面测绘工具：输入单位名称 / 域名 / IP，自动找全公网暴露资产，并用 ICP 备案、证书 O=、RDAP、ASN、统一社会信用代码、统计 ID、验证令牌等 A/B/C 证据证明归属，输出确认 / 疑",
+   "source": "github_repos",
+   "id": "gh:Zerdon-me/CyberCensus",
+   "new": true
+  },
+  {
+   "kind": "repo",
+   "title": "khikmadari/tfael-omni-oss",
+   "url": "https://github.com/khikmadari/tfael-omni-oss",
    "score": 16,
-   "why": "★1, topic shipping: AIS study of 468 tankers in the Gulf of Mexico (NOAA, 583k pings): auditable cleaning, operational states, anchorage wai",
+   "why": "★11, topic osint: Self-hosted unified command center: C4ISR tactical map with Cell-ID triangulation, multi-indicator OSINT, intelligence g",
    "source": "github_repos",
-   "id": "gh:Adversitas/ais-tanker-operations",
+   "id": "gh:khikmadari/tfael-omni-oss",
    "new": true
   },
   {
    "kind": "repo",
-   "title": "a-student-for-life/WAKE",
-   "url": "https://github.com/a-student-for-life/WAKE",
+   "title": "gbadedata/electricity-gas-price-ratio",
+   "url": "https://github.com/gbadedata/electricity-gas-price-ratio",
    "score": 15,
-   "why": "★0, topic ais: Exposure-matched evaluation of AIS anomaly detectors against 197 confirmed U.S. oil-incident vessels (2015–2025): data, ",
+   "why": "★0, topic energy-data: Open, tested dataset of household electricity and gas prices for 41 European countries (2007-2026), built from Eurostat,",
    "source": "github_repos",
-   "id": "gh:a-student-for-life/WAKE",
+   "id": "gh:gbadedata/electricity-gas-price-ratio",
+   "new": true
+  },
+  {
+   "kind": "repo",
+   "title": "Zapparelo/post-eeg-solar-germany",
+   "url": "https://github.com/Zapparelo/post-eeg-solar-germany",
+   "score": 15,
+   "why": "★0, topic energy-data: Open data: 417,003 German PV systems losing EEG feed-in tariff 2020–2028, by district (Kreis), state & size. CSV, CC BY ",
+   "source": "github_repos",
+   "id": "gh:Zapparelo/post-eeg-solar-germany",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Extended data: Multi-criteria land suitability analysis for onshore LNG facilities, Lermatang RDTR area, Masela Block, Indonesia",
+   "url": "https://zenodo.org/records/24658175",
+   "score": 15,
+   "why": "Zenodo dataset, published 2026-11-29",
+   "source": "zenodo",
+   "id": "zenodo:24658175",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Data and calculation workbooks for \"When does an extra-regional port substitute for a corridor partner? Bunkering accessibility on Korea–ASEAN liner rotations\"",
+   "url": "https://zenodo.org/records/24655478",
+   "score": 15,
+   "why": "Zenodo dataset, published 2026-11-30",
+   "source": "zenodo",
+   "id": "zenodo:24655478",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Data for \"U.S. Monetary Policy and African Real Exchange Rates: The Role of Oil-Price Response-Weighted Timing\"",
+   "url": "https://zenodo.org/records/24638228",
+   "score": 15,
+   "why": "Zenodo dataset, published 2026-11-29",
+   "source": "zenodo",
+   "id": "zenodo:24638228",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "SynTank-25k: Synthetic Overhead Images of Floating-Roof Oil Tanks with Exact Roof, Shadow and Camera Geometry",
+   "url": "https://zenodo.org/records/24395104",
+   "score": 15,
+   "why": "Zenodo dataset, published 2026-11-25",
+   "source": "zenodo",
+   "id": "zenodo:24395104",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Carbon nanotube–surfactant–polymer hybrid versus thyme–alkali formulations for tertiary oil recovery in Saharan quartz sand packs",
+   "url": "https://zenodo.org/records/24595548",
+   "score": 15,
+   "why": "Zenodo dataset, published 2026-11-27",
+   "source": "zenodo",
+   "id": "zenodo:24595548",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Compiled cold seep, seepage and gas hydrate data for the South China Sea: site inventory, dated paleo-seep episodes, global margin comparison and derived statistics",
+   "url": "https://zenodo.org/records/24584094",
+   "score": 15,
+   "why": "Zenodo dataset, published 2026-11-27",
+   "source": "zenodo",
+   "id": "zenodo:24584094",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Portable Gas Detector Market 2026-2035",
+   "url": "https://zenodo.org/records/24582608",
+   "score": 15,
+   "why": "Zenodo dataset, published 2026-11-27",
+   "source": "zenodo",
+   "id": "zenodo:24582608",
    "new": true
   },
   {
    "kind": "hn",
-   "title": "Iran's oil leverage is weakening. That could push it toward escalation",
-   "url": "https://www.cnn.com/2026/11/19/middleeast/iran-war-oil-flow-escalation-intl",
-   "score": 15,
-   "why": "HN 10 points, 0 comments (https://news.ycombinator.com/item?id=50573321)",
-   "source": "hn",
-   "id": "hn:50573321",
-   "new": true
-  },
-  {
-   "kind": "hn",
-   "title": "French activists demand a tear gas suspension over reported menstrual changes",
-   "url": "https://www.pbs.org/newshour/health/french-activists-demand-a-tear-gas-suspension-over-reported-menstrual-changes",
-   "score": 15,
-   "why": "HN 10 points, 2 comments (https://news.ycombinator.com/item?id=50609870)",
-   "source": "hn",
-   "id": "hn:50609870",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "Benchmark for the Liner Shipping Network Design Problem and Cargo Routing Problem",
-   "url": "https://zenodo.org/records/24460829",
-   "score": 15,
-   "why": "Zenodo dataset, published 2026-11-23",
-   "source": "zenodo",
-   "id": "zenodo:24460829",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "Research data for \"An unexpectedly large expansion of oil palm plantations in Africa\"",
-   "url": "https://zenodo.org/records/18403640",
-   "score": 15,
-   "why": "Zenodo dataset, published 2026-11-23",
-   "source": "zenodo",
-   "id": "zenodo:18403640",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "Dataset for Wilmington flow–geomechanics",
-   "url": "https://zenodo.org/records/24430098",
-   "score": 15,
-   "why": "Zenodo dataset, published 2026-11-21",
-   "source": "zenodo",
-   "id": "zenodo:24430098",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "Multiscale Characterization of Fat Crystal Networks in Palm Oil‑Sucrose Suspensions",
-   "url": "https://zenodo.org/records/20707176",
-   "score": 15,
-   "why": "Zenodo dataset, published 2026-11-16",
-   "source": "zenodo",
-   "id": "zenodo:20707176",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "Dataset for: Understanding methane cleavage on medium-entropy oxides",
-   "url": "https://zenodo.org/records/24375923",
-   "score": 15,
-   "why": "Zenodo dataset, published 2026-11-19",
-   "source": "zenodo",
-   "id": "zenodo:24375923",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "Resilient liquid-fuel energy transitions under climate, resource and geopolitical constraints",
-   "url": "https://zenodo.org/records/24375428",
-   "score": 15,
-   "why": "Zenodo dataset, published 2026-11-19",
-   "source": "zenodo",
-   "id": "zenodo:24375428",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "Wider riparian buffers in oil palm plantations increase riparian quality and decrease pest attack when combined with buffer management",
-   "url": "https://zenodo.org/records/24357203",
-   "score": 15,
-   "why": "Zenodo dataset, published 2026-11-19",
-   "source": "zenodo",
-   "id": "zenodo:24357203",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "1H-NMR spectra of Calanus oil in DCl3",
-   "url": "https://zenodo.org/records/24354450",
-   "score": 15,
-   "why": "Zenodo dataset, published 2026-11-18",
-   "source": "zenodo",
-   "id": "zenodo:24354450",
-   "new": true
-  },
-  {
-   "kind": "repo",
-   "title": "HIRATRA/hazardwatch",
-   "url": "https://github.com/HIRATRA/hazardwatch",
-   "score": 14,
-   "why": "★9, topic open-data: Real-time natural hazard monitoring on a live 3D globe: earthquakes, wildfires, cyclones and floods from open data, with",
-   "source": "github_repos",
-   "id": "gh:HIRATRA/hazardwatch",
-   "new": true
-  },
-  {
-   "kind": "repo",
-   "title": "christianpure/bible-data",
-   "url": "https://github.com/christianpure/bible-data",
-   "score": 14,
-   "why": "★4, topic open-data: Open data behind Christian Pure's Bible tools: Paul's journeys, saints, denominations and Easter dates",
-   "source": "github_repos",
-   "id": "gh:christianpure/bible-data",
-   "new": true
-  },
-  {
-   "kind": "repo",
-   "title": "chenxiachan/open-energy-map",
-   "url": "https://github.com/chenxiachan/open-energy-map",
-   "score": 14,
-   "why": "★4, topic open-data: Building energy you can trace to its source: an interactive map of heating demand from open data, with ranges instead of",
-   "source": "github_repos",
-   "id": "gh:chenxiachan/open-energy-map",
-   "new": true
-  },
-  {
-   "kind": "repo",
-   "title": "ranajahanzaib/maritime-anomaly-detection",
-   "url": "https://github.com/ranajahanzaib/maritime-anomaly-detection",
+   "title": "We Tested Kratom, Cannabinoids and Other Gas Station Drugs to See What's Inside",
+   "url": "https://www.nytimes.com/interactive/2026/11/23/well/gas-station-drugs-vape-weed-kratom-hallucinogens.html",
    "score": 13,
-   "why": "★3, topic ais: Trajectory intelligence and anomaly detection platform for AIS maritime data. Features kinematic feature extraction, tem",
-   "source": "github_repos",
-   "id": "gh:ranajahanzaib/maritime-anomaly-detection",
+   "why": "HN 8 points, 9 comments (https://news.ycombinator.com/item?id=50616567)",
+   "source": "hn",
+   "id": "hn:50616567",
    "new": true
   },
   {
    "kind": "hn",
-   "title": "Energy Wins Driving Optical Computing AI",
-   "url": "https://spectrum.ieee.org/optical-computing-ai",
+   "title": "Oil and shipping tankers hacked in recent weeks, per report",
+   "url": "https://techcrunch.com/2026/11/24/dozens-of-oil-and-shipping-tankers-hacked-in-recent-weeks-per-report/",
    "score": 12,
-   "why": "HN 7 points, 0 comments (https://news.ycombinator.com/item?id=50572344)",
+   "why": "HN 2 points, 0 comments (https://news.ycombinator.com/item?id=50641547)",
    "source": "hn",
-   "id": "hn:50572344",
-   "new": true
-  },
-  {
-   "kind": "hn",
-   "title": "Show HN: Port.fm – Internet radio tuned by decade, energy, or location",
-   "url": "https://port.fm/",
-   "score": 12,
-   "why": "HN 2 points, 0 comments (https://news.ycombinator.com/item?id=50556041)",
-   "source": "hn",
-   "id": "hn:50556041",
+   "id": "hn:50641547",
    "new": true
   },
   {
    "kind": "paper",
-   "title": "AI Surge Accelerates the Transition to Liquid Cooling: Rethinking Energy and Water Use in Data Center Cooling",
-   "url": "http://arxiv.org/abs/2611.23903v1",
+   "title": "Robust vessel trajectory prediction under long missing gaps",
+   "url": "http://arxiv.org/abs/2611.37036v1",
    "score": 11,
-   "why": "arXiv 2026-11-18: The power density of AI workloads is rapidly driving shifts to liquid cooling. This study rethinks and assesse",
+   "why": "arXiv 2026-11-27: Automatic Identification System (AIS) streams often contain long consecutive missing gaps that break trajector",
    "source": "arxiv",
-   "id": "arxiv:2611.23903",
+   "id": "arxiv:2611.37036",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "A Z-number optimization framework for sustainable tourism trip design: scripts, recorded results, and Baku routing observations",
+   "url": "https://zenodo.org/records/24671926",
+   "score": 10,
+   "why": "Zenodo dataset, published 2026-11-30",
+   "source": "zenodo",
+   "id": "zenodo:24671926",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Salterns metagenomes re-analysis (2026): MAGs, assemblies, binning, annotations, read surveys and metabolic models (part 3 of 3: DIAMOND hit tables of the read surveys)",
+   "url": "https://zenodo.org/records/24571885",
+   "score": 10,
+   "why": "Zenodo dataset, published 2026-11-29",
+   "source": "zenodo",
+   "id": "zenodo:24571885",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Salterns metagenomes re-analysis (2026): MAGs, assemblies, binning, annotations, read surveys and metabolic models (part 2 of 3: gene calls, annotations, read surveys, community gene profiles and metabolic models)",
+   "url": "https://zenodo.org/records/24571883",
+   "score": 10,
+   "why": "Zenodo dataset, published 2026-11-29",
+   "source": "zenodo",
+   "id": "zenodo:24571883",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Salterns metagenomes re-analysis (2026): MAGs, assemblies, binning, annotations, read surveys and metabolic models (part 1 of 3: MAGs, assemblies, binning, quality and taxonomy)",
+   "url": "https://zenodo.org/records/24571881",
+   "score": 10,
+   "why": "Zenodo dataset, published 2026-11-29",
+   "source": "zenodo",
+   "id": "zenodo:24571881",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Derived data, code and figures for: Cross-product consistency versus formal uncertainty in GRACE terrestrial water storage trend estimates",
+   "url": "https://zenodo.org/records/24656247",
+   "score": 10,
+   "why": "Zenodo dataset, published 2026-11-29",
+   "source": "zenodo",
+   "id": "zenodo:24656247",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Replication materials and analysis specifications for \"Too Small to See: What Five Maritime Disruptions Can and Cannot Tell Us about Dry Bulk Freight, 2022–2026\"",
+   "url": "https://zenodo.org/records/24643206",
+   "score": 10,
+   "why": "Zenodo dataset, published 2026-11-29",
+   "source": "zenodo",
+   "id": "zenodo:24643206",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Equations of State of Methane and Ammonia for Planetary Interior Modeling",
+   "url": "https://zenodo.org/records/24636226",
+   "score": 10,
+   "why": "Zenodo dataset, published 2026-11-28",
+   "source": "zenodo",
+   "id": "zenodo:24636226",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Site-selective, low-barrier dissociation of methane on Cr-terminated Cr2N(0001): calculation inputs, outputs, structures and analysis scripts",
+   "url": "https://zenodo.org/records/24617964",
+   "score": 10,
+   "why": "Zenodo dataset, published 2026-11-28",
+   "source": "zenodo",
+   "id": "zenodo:24617964",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Code and results for: Ship-related PM2.5 exposure and deaths along US coasts, 2015–2024",
+   "url": "https://zenodo.org/records/24615461",
+   "score": 10,
+   "why": "Zenodo dataset, published 2026-11-28",
+   "source": "zenodo",
+   "id": "zenodo:24615461",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "PHYSICOCHEMICAL CHARACTERIZATION OF SLAG AND SULFUR MODIFIED BITUMEN",
+   "url": "https://zenodo.org/records/24600030",
+   "score": 10,
+   "why": "Zenodo dataset, published 2026-11-27",
+   "source": "zenodo",
+   "id": "zenodo:24600030",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "METHODS FOR DETERMINING THE COMPOSITION AND PHYSICOCHEMICAL PROPERTIES OF BITUMEN",
+   "url": "https://zenodo.org/records/24599652",
+   "score": 10,
+   "why": "Zenodo dataset, published 2026-11-27",
+   "source": "zenodo",
+   "id": "zenodo:24599652",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Reproducibility archive for \"Which frequency sees a cold seep? Acoustic methane-flux error budget from a bubble-resolved forward chain\"",
+   "url": "https://zenodo.org/records/24589857",
+   "score": 10,
+   "why": "Zenodo dataset, published 2026-11-27",
+   "source": "zenodo",
+   "id": "zenodo:24589857",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Simulation data related to compute project NHRZIB - Volume-averaged modeling and simulation of structured catalysts: assumptions on the effective diffusivity in steam-methane reforming",
+   "url": "https://zenodo.org/records/24566035",
+   "score": 10,
+   "why": "Zenodo dataset, published 2026-11-26",
+   "source": "zenodo",
+   "id": "zenodo:24566035",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Seafloor methane flux is bookkeeping-limited: 14.7 (3.1–23) Tg yr⁻¹",
+   "url": "https://zenodo.org/records/24584790",
+   "score": 10,
+   "why": "Zenodo dataset, published 2026-11-27",
+   "source": "zenodo",
+   "id": "zenodo:24584790",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Climate Variability and West Antarctic Ice Sheet Collapse",
+   "url": "https://zenodo.org/records/24582875",
+   "score": 10,
+   "why": "Zenodo dataset, published 2026-11-27",
+   "source": "zenodo",
+   "id": "zenodo:24582875",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "Mopo: Industrial Case Study - Input Data",
+   "url": "https://zenodo.org/records/24565514",
+   "score": 10,
+   "why": "Zenodo dataset, published 2026-11-26",
+   "source": "zenodo",
+   "id": "zenodo:24565514",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "2026, NEO Energy (Production) Ltd, Culzean 4D OBN Seismic Survey, Site Survey, DECC Reference Number GS_2159",
+   "url": "https://www.data.gov.uk/dataset/2026-neo-energy-production-ltd-culzean-4d-obn-seismic-survey-site-survey-decc-reference-nu-2159",
+   "score": 10,
+   "why": "new on data.gov.uk (2026-11-27), query 'oil'",
+   "source": "ckan",
+   "id": "ckan:data.gov.uk:658216a8-cd02-4017-8ae4-39738c8a79cc",
    "new": true
   },
   {
    "kind": "hn",
-   "title": "Bangladesh's Rooppur 1 supplies country's first nuclear energy",
-   "url": "https://www.world-nuclear-news.org/articles/bangladeshs-rooppur-1-nuclear-supplies-countrys-first-nuclear-energy",
-   "score": 10,
-   "why": "HN 5 points, 0 comments (https://news.ycombinator.com/item?id=50532497)",
+   "title": "Fossil Fuel Companies Keep Your Energy Costs High – Jon Powers – Ted [video]",
+   "url": "https://www.youtube.com/watch?v=-Kv_5EUjGaE",
+   "score": 9,
+   "why": "HN 4 points, 1 comments (https://news.ycombinator.com/item?id=50694494)",
    "source": "hn",
-   "id": "hn:50532497",
+   "id": "hn:50694494",
    "new": true
   },
   {
-   "kind": "dataset",
-   "title": "UAV Thermography and Terrain Analysis at the Shaft No. 9 Uranium Waste-Rock Dump, Příbram, Czechia",
-   "url": "https://zenodo.org/records/24467388",
-   "score": 10,
-   "why": "Zenodo dataset, published 2026-11-23",
-   "source": "zenodo",
-   "id": "zenodo:24467388",
+   "kind": "hn",
+   "title": "The Energy of Thought",
+   "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something",
+   "score": 9,
+   "why": "HN 4 points, 0 comments (https://news.ycombinator.com/item?id=50671794)",
+   "source": "hn",
+   "id": "hn:50671794",
    "new": true
   },
   {
-   "kind": "dataset",
-   "title": "Near Surface Temperature and Differential Pressure Data and its Analysis at Waste Rock Dump near Shaft 9, Příbram, Czechia",
-   "url": "https://zenodo.org/records/20343499",
-   "score": 10,
-   "why": "Zenodo dataset, published 2026-11-23",
-   "source": "zenodo",
-   "id": "zenodo:20343499",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "CULTIVATION TECHNOLOGY OF AMARANTH (AMARANTHUS SPP.) UNDER THE AGROECOLOGICAL CONDITIONS OF UZBEKISTAN: AN EVIDENCE-BASED AGRONOMIC REVIEW",
-   "url": "https://zenodo.org/records/24458756",
-   "score": 10,
-   "why": "Zenodo dataset, published 2026-11-23",
-   "source": "zenodo",
-   "id": "zenodo:24458756",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "Data and analysis code for: Good human thinking populates AI's semantic blind spots",
-   "url": "https://zenodo.org/records/24450103",
-   "score": 10,
-   "why": "Zenodo dataset, published 2026-11-22",
-   "source": "zenodo",
-   "id": "zenodo:24450103",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "KORXONALARDA ELEKTRON BUXGALTERIYA HISOBINI YURITISHNING AFZALLIKLARI",
-   "url": "https://zenodo.org/records/24410661",
-   "score": 10,
-   "why": "Zenodo dataset, published 2026-11-21",
-   "source": "zenodo",
-   "id": "zenodo:24410661",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "Coastal marine eutrophication footprint of reactive nitrogen: global emission-to-impact model chain and GLORIA MRIO satellites (2015–2022)",
-   "url": "https://zenodo.org/records/24355793",
-   "score": 10,
-   "why": "Zenodo dataset, published 2026-11-18",
-   "source": "zenodo",
-   "id": "zenodo:24355793",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "Statistical Inferences for Non-Point-Source Contamination on Surface Water: Case Study with Produced Water Runoff to Petronila Creek, Texas, U.S.A.",
-   "url": "https://zenodo.org/records/24383381",
-   "score": 10,
-   "why": "Zenodo dataset, published 2026-11-19",
-   "source": "zenodo",
-   "id": "zenodo:24383381",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "Certified Carbon, Different Evidence: Conditional Fungibility in Indonesia's Carbon Market",
-   "url": "https://zenodo.org/records/24374303",
-   "score": 10,
-   "why": "Zenodo dataset, published 2026-11-19",
-   "source": "zenodo",
-   "id": "zenodo:24374303",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "Data for \"Bridging Scholarship and Practice in Information Systems Education: A Bibliometric Analysis of JISE and a Research Agenda\"",
-   "url": "https://zenodo.org/records/24370536",
-   "score": 10,
-   "why": "Zenodo dataset, published 2026-11-19",
-   "source": "zenodo",
-   "id": "zenodo:24370536",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "SRON Scientific GOSAT-2 Level 2 Data Products for XCO2 and XCH4",
-   "url": "https://zenodo.org/records/24365129",
-   "score": 10,
-   "why": "Zenodo dataset, published 2026-11-19",
-   "source": "zenodo",
-   "id": "zenodo:24365129",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "Data and code for a five-link budget of a cold-seep bubble plume at the Haima seep, South China Sea",
-   "url": "https://zenodo.org/records/24356585",
-   "score": 10,
-   "why": "Zenodo dataset, published 2026-11-19",
-   "source": "zenodo",
-   "id": "zenodo:24356585",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "LAMMPS Input Files for Methane Adsorption and Diffusion in Clay Nanoconfinement",
-   "url": "https://zenodo.org/records/24355000",
-   "score": 10,
-   "why": "Zenodo dataset, published 2026-11-18",
-   "source": "zenodo",
-   "id": "zenodo:24355000",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "Culture-enriched metagenomics recovers a novel, high-quality genome catalogue and a host-linked virome of the cultivable bovine rumen microbiome",
-   "url": "https://zenodo.org/records/24350670",
-   "score": 10,
-   "why": "Zenodo dataset, published 2026-11-18",
-   "source": "zenodo",
-   "id": "zenodo:24350670",
-   "new": true
-  },
-  {
-   "kind": "dataset",
-   "title": "Thermal property data of chalk and sandstone aquifers that are potential targets for aquifer thermal energy storage in the UK",
-   "url": "https://www.data.gov.uk/dataset/thermal-property-data-of-chalk-and-sandstone-aquifers-that-are-potential-targets-for-aquifer-th",
-   "score": 10,
-   "why": "new on data.gov.uk (2026-11-20), query 'energy'",
-   "source": "ckan",
-   "id": "ckan:data.gov.uk:0728f929-75db-4cdd-abbf-3b7bd6f255f0",
+   "kind": "hn",
+   "title": "Cycling Art, Energy, and Locomotion (1889)",
+   "url": "https://publicdomainreview.org/collection/cycling-art/",
+   "score": 8,
+   "why": "HN 3 points, 0 comments (https://news.ycombinator.com/item?id=50680324)",
+   "source": "hn",
+   "id": "hn:50680324",
    "new": true
   },
   {
    "kind": "paper",
-   "title": "Unlocking Heterogeneous Accelerator Flexibility in AI Data Centers: Sizing and Workload Allocation",
-   "url": "http://arxiv.org/abs/2611.27576v1",
+   "title": "EMMA: Efficient and Effective Cooperative Multi-Modal Analytics over Embodied AI Data",
+   "url": "http://arxiv.org/abs/2611.33765v1",
    "score": 6,
-   "why": "arXiv 2026-11-20: AI data centers are an emerging electricity demand, but limited local grid capacity could delay their connecti",
+   "why": "arXiv 2026-11-25: Embodied AI has seen growing real-world deployment, particularly in autonomous vehicles and robots. These vehi",
    "source": "arxiv",
-   "id": "arxiv:2611.27576",
+   "id": "arxiv:2611.33765",
    "new": true
   },
   {
    "kind": "paper",
-   "title": "Solver-Free and Cost-Aware Online Scheduling of AI Data Center Tasks",
-   "url": "http://arxiv.org/abs/2611.22239v1",
+   "title": "JaxNaviSim: A GPU-Accelerated, Data-Driven Simulator and Learning Benchmark for Maritime Navigation",
+   "url": "http://arxiv.org/abs/2611.30600v1",
    "score": 6,
-   "why": "arXiv 2026-11-17: AI data centers receive computing tasks continuously, whereas solver-based optimization takes time to run and ",
+   "why": "arXiv 2026-11-23: Coordinating vessels through the shared waterways of busy ports grows more challenging as vessel traffic incre",
    "source": "arxiv",
-   "id": "arxiv:2611.22239",
+   "id": "arxiv:2611.30600",
    "new": true
   },
   {
    "kind": "dataset",
-   "title": "",
-   "url": "https://data.europa.eu/data/datasets/39217297-7b52-4428-8bd3-e03fc1d3eed2",
+   "title": "Health Boards (February 2018) Names and Codes in SC",
+   "url": "https://www.data.gov.uk/dataset/health-boards-february-2018-names-and-codes-in-sc",
    "score": 5,
-   "why": "new on data.europa.eu (2026-11-20), query 'energy'",
+   "why": "new on data.gov.uk (2026-11-27), query 'energy'",
    "source": "ckan",
-   "id": "ckan:data.europa.eu:39217297-7b52-4428-8bd3-e03fc1d3eed2",
+   "id": "ckan:data.gov.uk:eb57f651-0216-405e-bbd8-77024b9fecb1",
    "new": true
   },
   {
    "kind": "dataset",
-   "title": "",
-   "url": "https://data.europa.eu/data/datasets/1dfabf72-00cd-4e1f-92b4-47947c1f5d5c",
+   "title": "UKCS offshore infrastructure pipeline linear removed (ED50)",
+   "url": "https://www.data.gov.uk/dataset/ukcs-offshore-infrastructure-pipeline-linear-removed-ed501",
    "score": 5,
-   "why": "new on data.europa.eu (2026-11-19), query 'energy'",
+   "why": "new on data.gov.uk (2026-11-25), query 'energy'",
    "source": "ckan",
-   "id": "ckan:data.europa.eu:1dfabf72-00cd-4e1f-92b4-47947c1f5d5c",
+   "id": "ckan:data.gov.uk:540bf12d-bf46-4b69-ad8a-e5960a101747",
    "new": true
   },
   {
    "kind": "dataset",
-   "title": "",
-   "url": "https://data.europa.eu/data/datasets/fa8ac588-dbb1-49ff-ae16-2011ceb92949~~1",
+   "title": "UKCS offshore infrastructure subsea linear removed (ED50)",
+   "url": "https://www.data.gov.uk/dataset/ukcs-offshore-infrastructure-subsea-linear-removed-ed501",
    "score": 5,
-   "why": "new on data.europa.eu (2026-11-20), query 'gas storage'",
+   "why": "new on data.gov.uk (2026-11-25), query 'energy'",
    "source": "ckan",
-   "id": "ckan:data.europa.eu:fa8ac588-dbb1-49ff-ae16-2011ceb92949~~1",
+   "id": "ckan:data.gov.uk:75678f9b-c91a-4d2c-aad0-69fac37845ab",
    "new": true
   },
   {
    "kind": "dataset",
-   "title": "Thermal property data for the Sherwood Sandstone Group from boreholes TH0422 and TH0424 at the UKGEOS Cheshire Geoenergy Observatory",
-   "url": "https://www.data.gov.uk/dataset/thermal-property-data-for-the-sherwood-sandstone-group-from-boreholes-th0422-and-th0424-at-the-",
+   "title": "UKCS offshore infrastructure pipeline freespans removed (ED50)",
+   "url": "https://www.data.gov.uk/dataset/ukcs-offshore-infrastructure-pipeline-freespans-removed-ed501",
    "score": 5,
-   "why": "new on data.gov.uk (2026-11-20), query 'gas storage'",
+   "why": "new on data.gov.uk (2026-11-25), query 'energy'",
    "source": "ckan",
-   "id": "ckan:data.gov.uk:182264dd-f009-4e71-ab6e-9fdf963ddd89",
+   "id": "ckan:data.gov.uk:3c50cf97-3443-4dc7-8c95-7e80e5153788",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "UKCS offshore infrastructure subsea linear removed (ETRS89)",
+   "url": "https://www.data.gov.uk/dataset/ukcs-offshore-infrastructure-subsea-linear-removed-etrs891",
+   "score": 5,
+   "why": "new on data.gov.uk (2026-11-25), query 'energy'",
+   "source": "ckan",
+   "id": "ckan:data.gov.uk:aa7a148a-3d4a-4b49-8e74-628b46b5dfce",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "UKCS offshore infrastructure subsea points removed (ED50)",
+   "url": "https://www.data.gov.uk/dataset/ukcs-offshore-infrastructure-subsea-points-removed-ed501",
+   "score": 5,
+   "why": "new on data.gov.uk (2026-11-25), query 'energy'",
+   "source": "ckan",
+   "id": "ckan:data.gov.uk:3d8d6bcf-2c38-4b83-acaa-7dbdc674d761",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "UKCS offshore infrastructure subsea points removed (WGS84)",
+   "url": "https://www.data.gov.uk/dataset/ukcs-offshore-infrastructure-subsea-points-removed-wgs841",
+   "score": 5,
+   "why": "new on data.gov.uk (2026-11-25), query 'energy'",
+   "source": "ckan",
+   "id": "ckan:data.gov.uk:e1898d05-89cd-4ac3-8004-013947f3c638",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "UKCS offshore infrastructure pipeline freespans removed (ETRS89)",
+   "url": "https://www.data.gov.uk/dataset/ukcs-offshore-infrastructure-pipeline-freespans-removed-etrs891",
+   "score": 5,
+   "why": "new on data.gov.uk (2026-11-25), query 'energy'",
+   "source": "ckan",
+   "id": "ckan:data.gov.uk:0a126d3b-842f-4b5e-b219-4745acd5ef05",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "UKCS offshore infrastructure subsea points removed (ETRS89)",
+   "url": "https://www.data.gov.uk/dataset/ukcs-offshore-infrastructure-subsea-points-removed-etrs891",
+   "score": 5,
+   "why": "new on data.gov.uk (2026-11-25), query 'energy'",
+   "source": "ckan",
+   "id": "ckan:data.gov.uk:c6fda297-0b0b-4b3d-a0be-cb832b686767",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "UKCS offshore infrastructure subsea linear removed (WGS84)",
+   "url": "https://www.data.gov.uk/dataset/ukcs-offshore-infrastructure-subsea-linear-removed-wgs841",
+   "score": 5,
+   "why": "new on data.gov.uk (2026-11-25), query 'energy'",
+   "source": "ckan",
+   "id": "ckan:data.gov.uk:fc4d5e8d-b217-46c7-b6ee-033c356e4ecb",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "UKCS offshore infrastructure pipeline freespans removed (WGS84)",
+   "url": "https://www.data.gov.uk/dataset/ukcs-offshore-infrastructure-pipeline-freespans-removed-wgs841",
+   "score": 5,
+   "why": "new on data.gov.uk (2026-11-25), query 'energy'",
+   "source": "ckan",
+   "id": "ckan:data.gov.uk:c1871c40-e83a-4774-83bd-747c60c048c5",
+   "new": true
+  },
+  {
+   "kind": "dataset",
+   "title": "National Trees Outside Woodland Map - Version 2",
+   "url": "https://www.data.gov.uk/dataset/national-trees-outside-woodland-map-version-2",
+   "score": 5,
+   "why": "new on data.gov.uk (2026-11-25), query 'shipping'",
+   "source": "ckan",
+   "id": "ckan:data.gov.uk:fe2894f3-3225-4b9f-a59d-9992a0fcc6b7",
    "new": true
   }
  ]
