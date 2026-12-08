@@ -1,19 +1,19 @@
 {
  "source": "IMF PortWatch, Daily Chokepoints Data, Strait of Hormuz (chokepoint6)",
  "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
- "publisher_last_edit": "2026-12-01T11:33:48Z",
- "checked_at_utc": "2026-12-02T00:12:45Z",
- "n_periods": 2890,
+ "publisher_last_edit": "2026-12-08T13:18:09Z",
+ "checked_at_utc": "2026-12-08T17:05:28Z",
+ "n_periods": 2897,
  "first_date": "2019-01-01",
- "latest_date": "2026-11-29",
+ "latest_date": "2026-12-06",
  "latest": {
-  "n_tanker": 0,
-  "capacity_tanker": 0,
-  "n_total": 3,
-  "capacity": 1124
+  "n_tanker": 1,
+  "capacity_tanker": 39815,
+  "n_total": 2,
+  "capacity": 40608
  },
- "raw_sha256": "4549a584af57df55b88959bca303cecc25166d4038801a8a73b682c6e812756a",
- "series_sha256": "b6c66bf1dee892744fc9ffcee1b5e7525188c5778a90eaacdbd47f47516959b3",
+ "raw_sha256": "58fcb3c07f78acb97d00f61aafb75b3038ba0e44d4be352279dae0094be71f55",
+ "series_sha256": "d85e1ccd7f5a0f68275a78e89aee83d6ea651fc268c606f17f3bb89a82314461",
  "year_sha256": {
   "2019": "67f97e51ab661a2290bbce1a2cd23c1f085a3f511917fe918a3389a62555a8b9",
   "2020": "be375fcd76c187d91f4648663e55d7a8802fcfcc826b73676cf1fbb097583d21",
@@ -22,58 +22,9 @@
   "2023": "dc62a20043842aa45032b8cc6f811947990debfee1a193e74d191394fa84f153",
   "2024": "60f5f89ed2ed657f29f79d561eb435788e4700ab589f8618d11b04a3a5e484b0",
   "2025": "6be0e3de7c3a41c94147efea604a5d345307de24ed4f896189b050699d6188e8",
-  "2026": "65d6660bb20652edef6620fdf8a20f47d2e341507cddeaf2368cfdbc747711ff"
+  "2026": "d72ba289d4e53c289e34d37419978e93beb64ee2a9f79634ca449dc04cdbda9d"
  },
  "recent": [
-  {
-   "date": "2026-11-02",
-   "n_tanker": 1,
-   "capacity_tanker": 0,
-   "n_total": 2,
-   "capacity": 0
-  },
-  {
-   "date": "2026-11-03",
-   "n_tanker": 2,
-   "capacity_tanker": 1728,
-   "n_total": 4,
-   "capacity": 74839
-  },
-  {
-   "date": "2026-11-04",
-   "n_tanker": 0,
-   "capacity_tanker": 0,
-   "n_total": 5,
-   "capacity": 97939
-  },
-  {
-   "date": "2026-11-05",
-   "n_tanker": 1,
-   "capacity_tanker": 4771,
-   "n_total": 5,
-   "capacity": 168171
-  },
-  {
-   "date": "2026-11-06",
-   "n_tanker": 1,
-   "capacity_tanker": 15038,
-   "n_total": 6,
-   "capacity": 94508
-  },
-  {
-   "date": "2026-11-07",
-   "n_tanker": 1,
-   "capacity_tanker": 0,
-   "n_total": 2,
-   "capacity": 0
-  },
-  {
-   "date": "2026-11-08",
-   "n_tanker": 1,
-   "capacity_tanker": 0,
-   "n_total": 3,
-   "capacity": 792
-  },
   {
    "date": "2026-11-09",
    "n_tanker": 1,
@@ -220,16 +171,65 @@
    "capacity_tanker": 0,
    "n_total": 3,
    "capacity": 1124
+  },
+  {
+   "date": "2026-11-30",
+   "n_tanker": 1,
+   "capacity_tanker": 0,
+   "n_total": 7,
+   "capacity": 140311
+  },
+  {
+   "date": "2026-12-01",
+   "n_tanker": 0,
+   "capacity_tanker": 0,
+   "n_total": 1,
+   "capacity": 0
+  },
+  {
+   "date": "2026-12-02",
+   "n_tanker": 0,
+   "capacity_tanker": 0,
+   "n_total": 1,
+   "capacity": 0
+  },
+  {
+   "date": "2026-12-03",
+   "n_tanker": 1,
+   "capacity_tanker": 287176,
+   "n_total": 6,
+   "capacity": 339030
+  },
+  {
+   "date": "2026-12-04",
+   "n_tanker": 0,
+   "capacity_tanker": 0,
+   "n_total": 0,
+   "capacity": 0
+  },
+  {
+   "date": "2026-12-05",
+   "n_tanker": 0,
+   "capacity_tanker": 0,
+   "n_total": 2,
+   "capacity": 71235
+  },
+  {
+   "date": "2026-12-06",
+   "n_tanker": 1,
+   "capacity_tanker": 39815,
+   "n_total": 2,
+   "capacity": 40608
   }
  ],
  "wayback": [
   {
    "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0?f=json",
-   "archive": "https://web.archive.org/web/20261202001342/https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0?f=json"
+   "archive": "https://web.archive.org/web/20261208170537/https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0?f=json"
   },
   {
    "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&returnGeometry=false&where=portid%3D%27chokepoint6%27&outFields=date%2Cn_tanker%2Ccapacity_tanker%2Cn_total%2Ccapacity&orderByFields=date&resultOffset=0&resultRecordCount=1000",
-   "archive": "https://web.archive.org/web/20261124233846/https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&returnGeometry=false&where=portid%3D%27chokepoint6%27&outFields=date%2Cn_tanker%2Ccapacity_tanker%2Cn_total%2Ccapacity&orderByFields=date&resultOffset=0&resultRecordCount=1000"
+   "archive": "https://web.archive.org/web/20261202124200/https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&returnGeometry=false&where=portid%3D%27chokepoint6%27&outFields=date%2Cn_tanker%2Ccapacity_tanker%2Cn_total%2Ccapacity&orderByFields=date&resultOffset=0&resultRecordCount=1000"
   }
  ]
 }
