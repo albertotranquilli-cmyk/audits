@@ -1,16 +1,16 @@
 {
  "source": "EIA weekly US commercial crude stocks excl. SPR (WCESTUS1), kb",
  "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCESTUS1&f=W",
- "publisher_last_edit": "12/2/2026",
- "checked_at_utc": "2026-12-03T05:29:37Z",
- "n_periods": 2305,
+ "publisher_last_edit": "12/9/2026",
+ "checked_at_utc": "2026-12-09T19:19:10Z",
+ "n_periods": 2306,
  "first_date": "1982-08-20",
- "latest_date": "2026-11-27",
+ "latest_date": "2026-12-04",
  "latest": {
-  "stocks_kbbl": 422194
+  "stocks_kbbl": 424555
  },
- "raw_sha256": "5c50b862640062db34c4e990c7fd142117d8bdaac9559792a92642a7ea646516",
- "series_sha256": "668e6fd03212734582e0fbf18ddef5a32887616cac84b80f6ae0af6e9b0e79ef",
+ "raw_sha256": "9977e0d825a10eca217d543766a70655604f204c04d8bda69d5aa8ca85886586",
+ "series_sha256": "f38d0dab323121146f34f618b703f2a3dad484b0ca029d129f62ebc187eee082",
  "year_sha256": {
   "1982": "d428318bdd832d66bf2d998b67e6caccae2ba91f68acf7712f13fef9ae9227ac",
   "1983": "c15a92e299eea97c4849ef416fccefb0feac8ff8b65bf5d27d54ebed6e1a5bb8",
@@ -56,13 +56,9 @@
   "2023": "fc215b9e94df9ca61ee9f417b6877889e3c43ec155c259f2106e8e8fe8c44fbc",
   "2024": "b1a62e15a51baf47079867e0c069fad2940f4ba2f3c38faff78d69ba0d9d023c",
   "2025": "15d3b52a9432fc853f6b4d93206014f837db9e31476cb474ca062a40f055581f",
-  "2026": "b9fe53ea3a10298a97b34c4d919c1434c8fb654d17c12fe65694b6bbac7cb3b3"
+  "2026": "d49231677c532cd60d0c2c6fb2bf93e159c9f642239384e9ca461ca69c455b58"
  },
  "recent": [
-  {
-   "date": "2026-10-09",
-   "stocks_kbbl": 415577
-  },
   {
    "date": "2026-10-16",
    "stocks_kbbl": 412517
@@ -90,12 +86,16 @@
   {
    "date": "2026-11-27",
    "stocks_kbbl": 422194
+  },
+  {
+   "date": "2026-12-04",
+   "stocks_kbbl": 424555
   }
  ],
  "wayback": [
   {
    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCESTUS1&f=W",
-   "archive": "https://web.archive.org/web/20261203030430/https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCESTUS1&f=W"
+   "archive": "https://web.archive.org/web/20261209191934/https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCESTUS1&f=W"
   }
  ]
 }
