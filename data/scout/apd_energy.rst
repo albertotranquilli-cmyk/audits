@@ -16,7 +16,7 @@
         
 * |FIXME_ICON| `ECO - The ECO data set is a comprehensive data set for non-intrusive load monitoring and [...] <http://www.vs.inf.ethz.ch/res/show.html?what=eco-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Energy/ECO.yml>`_]
         
-* |OK_ICON| `U.S. Energy Information Administration (EIA) <https://www.eia.gov/electricity/data/eia923/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Energy/EIA.yml>`_]
+* |FIXME_ICON| `U.S. Energy Information Administration (EIA) <https://www.eia.gov/electricity/data/eia923/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Energy/EIA.yml>`_]
         
 * |OK_ICON| `France Tempo Days and Winter Electricity Consumption - Daily colour of the French EDF Tempo [...] <https://huggingface.co/datasets/JourTempo/tempo-hivers-france>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Energy/France-Tempo-Days-and-Winter-Consumption.yml>`_]
         

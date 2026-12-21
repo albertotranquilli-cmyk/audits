@@ -2,37 +2,23 @@
  "source": "JODI Oil World Database, China crude oil, kb/d",
  "source_url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/",
  "publisher_last_edit": null,
- "checked_at_utc": "2026-10-20T18:45:07Z",
- "n_periods": 20,
+ "checked_at_utc": "2026-12-21T13:27:29Z",
+ "n_periods": 22,
  "first_date": "2025-01",
- "latest_date": "2026-08",
+ "latest_date": "2026-10",
  "latest": {
-  "production": 4352.5665,
-  "imports": 8955.9019,
-  "exports": 61.4774,
-  "refinery_intake": 13247.0748
+  "production": 4357.5252,
+  "imports": 9902.7794,
+  "exports": null,
+  "refinery_intake": 14260.3045
  },
- "raw_sha256": "c0b9d9d56f484169b8bfbe9aa1c43789cde6e36558a939f1687a2b326408a5a1",
- "series_sha256": "fa24b1cdd75de8b4c659a20deba4febe7c3b76a14dc501403263ea722bafc21c",
+ "raw_sha256": "dbff6604b8db310e6160ce1cb335ee1e2b5e0b60cebdd6790b0bd6458c665b23",
+ "series_sha256": "3e7785d9691c605b6feefd808f19f247f4784ce2a500313bbe679334a9a2e5ec",
  "year_sha256": {
   "2025": "6a1c2d653a939c78e7cb4405cb6233848679fa66ecca6fd9a0e0646e7016960a",
-  "2026": "a79aa1f69d245fe20c30f17d11542929db35bead75dde7cca17b8c06a51d1e3b"
+  "2026": "37229f71c70affbca45a39f2bc0b940bae440053efb50898f05cf65af686e34a"
  },
  "recent": [
-  {
-   "date": "2026-03",
-   "production": 4502.2723,
-   "imports": 11802.2013,
-   "exports": 46.8677,
-   "refinery_intake": 16257.4839
-  },
-  {
-   "date": "2026-04",
-   "production": 4378.092,
-   "imports": 9386.924,
-   "exports": 71.492,
-   "refinery_intake": 13693.768
-  },
   {
    "date": "2026-05",
    "production": 4384.4439,
@@ -60,16 +46,32 @@
    "imports": 8955.9019,
    "exports": 61.4774,
    "refinery_intake": 13247.0748
+  },
+  {
+   "date": "2026-09",
+   "production": 4443.24,
+   "imports": 9051.424,
+   "exports": 6.4998,
+   "refinery_intake": 13488.076
+  },
+  {
+   "date": "2026-10",
+   "production": 4357.5252,
+   "imports": 9902.7794,
+   "exports": null,
+   "refinery_intake": 14260.3045
   }
  ],
  "wayback": [
   {
    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2025.csv",
-   "archive": "https://web.archive.org/web/20261020184811/https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2025.csv"
+   "archive": null,
+   "error": "HTTP Error 520: UNKNOWN"
   },
   {
    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/primaryyear2026.csv",
-   "archive": "https://web.archive.org/web/20261020215600/https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/primaryyear2026.csv"
+   "archive": null,
+   "error": "HTTP Error 520: UNKNOWN"
   }
  ]
 }
