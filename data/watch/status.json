@@ -1,8 +1,8 @@
 {
  "portwatch_hormuz": {
-  "consecutive_failures": 1,
-  "last_failure_utc": "2026-12-28T14:44:48Z",
-  "last_error": "API error: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (11634 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}"
+  "consecutive_failures": 2,
+  "last_failure_utc": "2026-12-29T13:52:10Z",
+  "last_error": "API error: {'code': 400, 'message': 'Invalid URL', 'details': ['Invalid URL']}"
  },
  "jodi_china_crude": {
   "consecutive_failures": 0
