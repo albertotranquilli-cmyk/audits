@@ -2,9 +2,9 @@
  "source": "JODI Oil World Database, China crude oil, kb/d",
  "source_url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/",
  "publisher_last_edit": null,
- "checked_at_utc": "2026-12-21T13:27:29Z",
- "n_periods": 22,
- "first_date": "2025-01",
+ "checked_at_utc": "2027-01-01T13:54:03Z",
+ "n_periods": 10,
+ "first_date": "2026-01",
  "latest_date": "2026-10",
  "latest": {
   "production": 4357.5252,
@@ -12,10 +12,9 @@
   "exports": null,
   "refinery_intake": 14260.3045
  },
- "raw_sha256": "dbff6604b8db310e6160ce1cb335ee1e2b5e0b60cebdd6790b0bd6458c665b23",
- "series_sha256": "3e7785d9691c605b6feefd808f19f247f4784ce2a500313bbe679334a9a2e5ec",
+ "raw_sha256": "4c8e087ae652d4e161deb80e60690c6b9d6b0b2b8ad3f281b3ea1c946f4e86d6",
+ "series_sha256": "37229f71c70affbca45a39f2bc0b940bae440053efb50898f05cf65af686e34a",
  "year_sha256": {
-  "2025": "6a1c2d653a939c78e7cb4405cb6233848679fa66ecca6fd9a0e0646e7016960a",
   "2026": "37229f71c70affbca45a39f2bc0b940bae440053efb50898f05cf65af686e34a"
  },
  "recent": [
@@ -60,16 +59,6 @@
    "imports": 9902.7794,
    "exports": null,
    "refinery_intake": 14260.3045
-  }
- ],
- "wayback": [
-  {
-   "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2025.csv",
-   "archive": "https://web.archive.org/web/20261222125530/https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2025.csv"
-  },
-  {
-   "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/primaryyear2026.csv",
-   "archive": "https://web.archive.org/web/20261222125737/https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/primaryyear2026.csv"
   }
  ]
 }
